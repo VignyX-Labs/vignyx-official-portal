@@ -1,7 +1,7 @@
 "use client";
 
 import VignyXLogo from "./VignyXLogo";
-import { CONTACT_EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/constants";
+import { CONTACT_EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL, COMPANY_NAME } from "@/lib/constants";
 
 const footerLinks = {
   Product: [
@@ -128,7 +128,7 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} VignyX One Private Limited. All rights reserved.
+            © {new Date().getFullYear()} {COMPANY_NAME}. All rights reserved.
           </p>
           <p className="text-slate-600 text-sm">
             Made in India for Indian Healthcare

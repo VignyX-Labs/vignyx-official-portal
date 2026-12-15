@@ -24,6 +24,7 @@ export const retailPlans: RetailPlan[] = [
     scans: "30 AI bill scans / month",
     features: [
       "GST billing with bill PDF & WhatsApp bills",
+      "AI Bill Reader — 30 supplier bills / month",
       "Loose tablet & strip billing",
       "Schedule H / H1 / X register",
       "Udhaar — customer credit & dues",
@@ -43,7 +44,7 @@ export const retailPlans: RetailPlan[] = [
     popular: true,
     features: [
       "Everything in Starter",
-      "AI Bill Reader — upload any supplier bill",
+      "AI Bill Reader — 300 supplier bills / month",
       "Purchase orders & bill-vs-order checking",
       "Expiry returns & credit recovery",
       "Distributor payables & due dates",

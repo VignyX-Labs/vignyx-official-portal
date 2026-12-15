@@ -23,7 +23,7 @@ export default function BackToTopButton() {
           transition={{ duration: 0.2 }}
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           aria-label="Back to top"
-          className="fixed z-40 bottom-40 right-4 md:bottom-24 md:right-6 w-11 h-11 rounded-full bg-white border border-[#e2e8f0] shadow-lg flex items-center justify-center text-[#4338ca] hover:bg-indigo-50 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4338ca]/50 focus-visible:ring-offset-2"
+          className="hidden md:flex fixed z-40 bottom-24 right-6 w-11 h-11 rounded-full bg-white border border-[#e2e8f0] shadow-lg items-center justify-center text-[#4338ca] hover:bg-indigo-50 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4338ca]/50 focus-visible:ring-offset-2"
         >
           <HiArrowUp size={18} aria-hidden="true" />
         </motion.button>

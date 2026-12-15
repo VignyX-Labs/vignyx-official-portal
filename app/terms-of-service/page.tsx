@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { COMPANY_NAME, COMPANY_LOCATION } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Terms of Service — VignyX",
+  title: "Terms of Service",
   description: "VignyX Terms of Service — the rules governing use of our platform.",
   alternates: {
     canonical: "/terms-of-service",
@@ -19,24 +20,24 @@ export default function TermsOfService() {
           <div className="mb-10">
             <span className="text-[#4338ca] text-sm font-semibold uppercase tracking-widest">Legal</span>
             <h1 className="text-4xl font-bold text-[#0f172a] mt-2 mb-4">Terms of Service</h1>
-            <p className="text-slate-500 text-sm">Last updated: October 2026</p>
+            <p className="text-slate-500 text-sm">Last updated: December 2026</p>
           </div>
 
           <div className="space-y-8 text-slate-700 leading-relaxed">
             <section>
               <h2 className="text-xl font-bold text-[#0f172a] mb-3">1. Acceptance of Terms</h2>
               <p>
-                By accessing or using VignyX (&quot;Service&quot;), you agree to be bound by these Terms of Service.
+                VignyX (&quot;Service&quot;) is operated by {COMPANY_NAME} (&quot;we&quot;, &quot;us&quot;). By accessing or using the Service, you agree to be bound by these Terms of Service.
                 If you do not agree, please do not use our Service. These terms apply to all users, including
-                medical shop owners, hospital pharmacy managers, and distributors.
+                pharmacies, pharmacy chains, hospital pharmacies, godowns, distributors, C&amp;F agents and pharma companies.
               </p>
             </section>
 
             <section>
               <h2 className="text-xl font-bold text-[#0f172a] mb-3">2. Description of Service</h2>
               <p>
-                VignyX provides an AI-powered inventory management platform for Indian healthcare businesses,
-                including features for stock tracking, expiry management, billing, WhatsApp alerts, and analytics.
+                VignyX provides an AI-powered pharmacy and pharma cloud platform for Indian healthcare businesses,
+                including features for billing, AI bill reading, purchasing, stock tracking, expiry management, billing, WhatsApp alerts, and analytics.
               </p>
             </section>
 
@@ -91,7 +92,8 @@ export default function TermsOfService() {
               <h2 className="text-xl font-bold text-[#0f172a] mb-3">8. Contact</h2>
               <p>
                 For questions about these Terms:<br />
-                <strong>VignyX One Private Limited</strong><br />
+                <strong>{COMPANY_NAME}</strong><br />
+                {COMPANY_LOCATION}<br />
                 <a href="mailto:vignyx.labs@gmail.com" className="text-[#4338ca] hover:underline">vignyx.labs@gmail.com</a>
               </p>
             </section>

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { COMPANY_NAME, COMPANY_LOCATION } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Refund Policy — VignyX",
+  title: "Refund Policy",
   description: "VignyX Refund Policy — cancellation, refund, and free trial terms.",
   alternates: {
     canonical: "/refund-policy",
@@ -19,7 +20,7 @@ export default function RefundPolicy() {
           <div className="mb-10">
             <span className="text-[#4338ca] text-sm font-semibold uppercase tracking-widest">Legal</span>
             <h1 className="text-4xl font-bold text-[#0f172a] mt-2 mb-4">Refund Policy</h1>
-            <p className="text-slate-500 text-sm">Last updated: October 2026</p>
+            <p className="text-slate-500 text-sm">Last updated: December 2026</p>
           </div>
 
           <div className="space-y-8 text-slate-700 leading-relaxed">
@@ -70,7 +71,8 @@ export default function RefundPolicy() {
               <h2 className="text-xl font-bold text-[#0f172a] mb-3">6. Contact</h2>
               <p>
                 For refund requests or billing questions:<br />
-                <strong>VignyX Technologies Pvt Ltd</strong><br />
+                <strong>{COMPANY_NAME}</strong><br />
+                {COMPANY_LOCATION}<br />
                 <a href="mailto:vignyx.labs@gmail.com" className="text-[#4338ca] hover:underline">vignyx.labs@gmail.com</a>
               </p>
             </section>

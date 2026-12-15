@@ -14,7 +14,7 @@ export default function WhatsAppFloatButton() {
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"
       onClick={() => trackEvent("cta_click", { cta: "whatsapp_float", location: "global" })}
-      className="fixed z-40 bottom-24 right-4 md:bottom-6 md:right-6 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 shadow-xl flex items-center justify-center transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-500/50 focus-visible:ring-offset-2"
+      className="hidden md:flex fixed z-40 bottom-6 right-6 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 shadow-xl items-center justify-center transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-500/50 focus-visible:ring-offset-2"
     >
       {!reduceMotion && (
         <span className="absolute inset-0 rounded-full bg-green-500 animate-ping opacity-30" />

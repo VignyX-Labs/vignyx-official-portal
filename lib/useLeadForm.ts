@@ -18,7 +18,10 @@ export function useLeadForm() {
 
   useEffect(() => {
     fetch("/api/lead/token")
-      .then((res) => res.json())
+      .then((res) => {
+        if (!res.ok) throw new Error("token unavailable");
+        return res.json();
+      })
       .then(setLeadToken)
       .catch(() => setLeadToken(null));
   }, []);
@@ -29,7 +32,8 @@ export function useLeadForm() {
     if (!leadToken) {
       return {
         success: false,
-        error: "Still loading — please try again in a moment.",
+        error:
+          "The form couldn't load. Please try again in a moment, or message us on WhatsApp.",
       };
     }
 

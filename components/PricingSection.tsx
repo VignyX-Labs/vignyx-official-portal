@@ -340,7 +340,7 @@ export default function PricingSection() {
           <div
             role="tablist"
             aria-label="Business type"
-            className="flex gap-2 overflow-x-auto max-w-full bg-white border border-[#e2e8f0] rounded-2xl p-1.5 no-scrollbar"
+            className="flex flex-wrap justify-center sm:flex-nowrap gap-2 sm:overflow-x-auto max-w-full bg-white border border-[#e2e8f0] rounded-2xl p-1.5 no-scrollbar"
           >
             {segments.map((s) => (
               <button

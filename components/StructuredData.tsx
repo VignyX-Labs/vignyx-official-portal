@@ -1,11 +1,18 @@
-import { SITE_URL, CONTACT_EMAIL, INSTAGRAM_URL } from "@/lib/constants";
+import { SITE_URL, CONTACT_EMAIL, INSTAGRAM_URL, COMPANY_NAME } from "@/lib/constants";
 
 export default function StructuredData() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "VignyX",
+    legalName: COMPANY_NAME,
     url: SITE_URL,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Tirupati",
+      addressRegion: "Andhra Pradesh",
+      addressCountry: "IN",
+    },
     logo: `${SITE_URL}/icon-512.png`,
     email: CONTACT_EMAIL,
     sameAs: [INSTAGRAM_URL],
@@ -21,6 +28,7 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "VignyX",
+    publisher: { "@type": "Organization", name: COMPANY_NAME },
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web, Android",
     description:

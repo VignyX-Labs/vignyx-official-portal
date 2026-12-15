@@ -108,6 +108,7 @@ export default function DesktopDashboardSection() {
             initial={{ opacity: 0, x: 30 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.7, delay: 0.3 }}
+            className="min-w-0"
           >
             <DesktopMockup />
           </motion.div>

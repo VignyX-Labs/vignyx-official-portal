@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { COMPANY_NAME, COMPANY_LOCATION } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — VignyX",
+  title: "Privacy Policy",
   description: "VignyX Privacy Policy — how we collect, use, and protect your data.",
   alternates: {
     canonical: "/privacy-policy",
@@ -19,7 +20,7 @@ export default function PrivacyPolicy() {
           <div className="mb-10">
             <span className="text-[#4338ca] text-sm font-semibold uppercase tracking-widest">Legal</span>
             <h1 className="text-4xl font-bold text-[#0f172a] mt-2 mb-4">Privacy Policy</h1>
-            <p className="text-slate-500 text-sm">Last updated: May 2026</p>
+            <p className="text-slate-500 text-sm">Last updated: December 2026</p>
           </div>
 
           <div className="prose prose-slate max-w-none">
@@ -27,8 +28,8 @@ export default function PrivacyPolicy() {
               <section>
                 <h2 className="text-xl font-bold text-[#0f172a] mb-3">1. Information We Collect</h2>
                 <p>
-                  VignyX collects information you provide when you register for an account, including your name,
-                  email address, WhatsApp number, and business information (shop name, location, number of racks).
+                  VignyX is operated by {COMPANY_NAME}. We collect information you provide when you register for an account, including your name,
+                  email address, WhatsApp number, and business information (business name, business type and location).
                 </p>
                 <p className="mt-3">
                   We also collect usage data such as inventory transactions, billing records, and system logs
@@ -90,8 +91,8 @@ export default function PrivacyPolicy() {
                 <h2 className="text-xl font-bold text-[#0f172a] mb-3">7. Contact</h2>
                 <p>
                   For privacy-related concerns, please contact us at:<br />
-                  <strong>VignyX One Private Limited</strong><br />
-                  Tirupati, Andhra Pradesh, India<br />
+                  <strong>{COMPANY_NAME}</strong><br />
+                  {COMPANY_LOCATION}<br />
                   <a href="mailto:vignyx.labs@gmail.com" className="text-[#4338ca] hover:underline">vignyx.labs@gmail.com</a>
                 </p>
               </section>

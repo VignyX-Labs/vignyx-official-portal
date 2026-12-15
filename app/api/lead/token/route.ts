@@ -8,6 +8,11 @@ export const dynamic = "force-dynamic";
 
 export async function GET() {
   const timestamp = Date.now();
-  const token = signToken(timestamp);
-  return NextResponse.json({ timestamp, token });
+  try {
+    const token = signToken(timestamp);
+    return NextResponse.json({ timestamp, token });
+  } catch (err) {
+    console.error("Lead token unavailable:", err);
+    return NextResponse.json({ error: "Form unavailable" }, { status: 503 });
+  }
 }

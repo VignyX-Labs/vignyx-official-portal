@@ -3,9 +3,12 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Delete Your Account — VignyX",
+  title: "Delete Your Account",
   description:
     "How to request deletion of your VignyX account and associated data.",
+  alternates: {
+    canonical: "/delete-account",
+  },
 };
 
 export default function DeleteAccount() {
