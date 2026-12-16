@@ -56,6 +56,7 @@ function buildEmailContent(
       <p><strong>Name:</strong> ${esc(data.name)}</p>
       <p><strong>WhatsApp:</strong> ${esc(data.phone)}</p>
       <p><strong>City:</strong> ${esc(data.city || "Not provided")}</p>
+      <p><strong>Business type:</strong> ${esc(data.businessType || "Not provided")}</p>
     `,
   };
 }

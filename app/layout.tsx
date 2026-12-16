@@ -3,9 +3,6 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { SITE_URL } from "@/lib/constants";
 import { ToastProvider } from "@/components/ui/Toast";
-import WhatsAppFloatButton from "@/components/ui/WhatsAppFloatButton";
-import BackToTopButton from "@/components/ui/BackToTopButton";
-import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
 import StructuredData from "@/components/StructuredData";
 import Analytics from "@/components/Analytics";
 
@@ -24,22 +21,22 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   title: {
-    default: "VignyX — AI-Powered Pharmacy & Pharma Cloud for India",
-    template: "%s | VignyX",
+    default: "VignyX Labs: Pharmacy Billing Software & Pharma ERP for India",
+    template: "%s | VignyX Labs",
   },
   description:
-    "Billing, stock, AI bill reading, purchase orders, distributor payments and GST — in one cloud. For pharmacies, chains, hospitals, godowns, distributors, C&F agents and pharma companies across India.",
+    "VignyX Labs is pharmacy billing software and a pharma ERP for India: GST billing, medical store inventory by batch and expiry, AI supplier bill reader, purchasing, distributor payments and GST for pharmacies, chains, hospitals, godowns, distributors, C&F agents and pharma companies.",
   keywords:
     "pharmacy software, pharmacy billing software, medical store software, AI invoice reader pharmacy, pharmacy inventory management, pharmacy chain software, pharma distributor software, C&F agent software, hospital pharmacy software, GST billing pharmacy, Marg alternative",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "VignyX — AI-Powered Pharmacy & Pharma Cloud",
+    title: "VignyX Labs: Pharmacy Billing Software & Pharma ERP for India",
     description:
       "Billing, stock, AI bill reading, purchasing, payments and GST — one connected cloud for Indian pharmacies, chains, hospitals and the pharma supply chain.",
     url: SITE_URL,
-    siteName: "VignyX",
+    siteName: "VignyX Labs",
     locale: "en_IN",
     type: "website",
     images: [
@@ -47,13 +44,13 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "VignyX — AI-Powered Pharmacy & Pharma Cloud",
+        alt: "VignyX Labs pharmacy and pharma cloud",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "VignyX — AI-Powered Pharmacy & Pharma Cloud for India",
+    title: "VignyX Labs: Pharmacy Billing Software & Pharma ERP for India",
     description:
       "Billing, stock, AI bill reading, purchasing, payments and GST — one connected cloud for pharmacies and the pharma supply chain.",
     images: ["/og-image.png"],
@@ -78,9 +75,6 @@ export default function RootLayout({
         <StructuredData />
         <ToastProvider>
           {children}
-          <WhatsAppFloatButton />
-          <BackToTopButton />
-          <StickyMobileCTA />
         </ToastProvider>
         <Analytics />
       </body>

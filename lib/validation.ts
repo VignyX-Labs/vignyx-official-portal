@@ -35,6 +35,7 @@ export const earlyAccessLeadSchema = z.object({
     .trim()
     .regex(phoneRegex, "Please enter a valid Indian mobile number"),
   city: z.string().trim().max(100).optional().or(z.literal("")),
+  businessType: z.string().trim().max(60).optional().or(z.literal("")),
   ...tokenFields,
 });
 

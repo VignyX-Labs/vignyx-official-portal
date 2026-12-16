@@ -1,58 +1,59 @@
-import dynamic from "next/dynamic";
-import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import PainPointsSection from "@/components/PainPointsSection";
-import WhoIsItForSection from "@/components/WhoIsItForSection";
-import AIBillReaderSection from "@/components/sections/AIBillReaderSection";
-import FeaturesSection from "@/components/FeaturesSection";
-import HowItWorksSection from "@/components/HowItWorksSection";
-import OperatingModelSection from "@/components/sections/OperatingModelSection";
-import ReplenishmentSection from "@/components/sections/ReplenishmentSection";
-import GodownOperationsSection from "@/components/sections/GodownOperationsSection";
-import ChainInventorySection from "@/components/sections/ChainInventorySection";
-import DesktopDashboardSection from "@/components/sections/DesktopDashboardSection";
-import TeamAccessSection from "@/components/sections/TeamAccessSection";
-import ComparisonSection from "@/components/sections/ComparisonSection";
-import WhyChooseSection from "@/components/sections/WhyChooseSection";
-import PricingSection from "@/components/PricingSection";
-import OffersSection from "@/components/sections/OffersSection";
-import SecurityTrustSection from "@/components/sections/SecurityTrustSection";
-import GetStartedSection from "@/components/GetStartedSection";
-import Footer from "@/components/Footer";
+import type { Metadata } from "next";
+import Script from "next/script";
+import "./home.css";
+import { HOME_MARKUP } from "@/lib/homeMarkup";
+import { HOME_FAQ } from "@/lib/data/homeFaq";
 
-// Code-split without ssr:false — these still render on the server for SEO/schema
-// (FAQ text feeds the FAQPage JSON-LD; ROI copy is index-worthy),
-// but their client JS is split into separate chunks instead of the main bundle.
-const ROICalculatorSection = dynamic(
-  () => import("@/components/sections/ROICalculatorSection")
-);
-const FAQSection = dynamic(() => import("@/components/sections/FAQSection"));
+export const metadata: Metadata = {
+  title: {
+    absolute: "VignyX Labs: Pharmacy Billing Software & Pharma ERP for India",
+  },
+  description:
+    "VignyX Labs is pharmacy billing software and a pharma ERP for India: GST billing, medical store inventory by batch and expiry, AI supplier bill reader, purchase orders, distributor payments and GSTR-1. For retail pharmacies, chains, hospitals, godowns, distributors, C&F agents and pharma companies.",
+  keywords: [
+    "pharmacy billing software",
+    "medical store software",
+    "pharmacy software India",
+    "pharma ERP",
+    "pharmacy inventory management",
+    "GST billing software for pharmacy",
+    "medical shop billing app",
+    "pharmacy chain software",
+    "hospital pharmacy software",
+    "pharma distributor software",
+    "C&F agent software",
+    "stockist software",
+    "godown inventory software",
+    "AI invoice reader",
+    "expiry management",
+    "Marg alternative",
+  ],
+  alternates: { canonical: "/" },
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: HOME_FAQ.map(([q, a]) => ({
+    "@type": "Question",
+    name: q,
+    acceptedAnswer: { "@type": "Answer", text: a },
+  })),
+};
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
-      <Navbar />
-      <HeroSection />
-      <PainPointsSection />
-      <WhoIsItForSection />
-      <AIBillReaderSection />
-      <FeaturesSection />
-      <HowItWorksSection />
-      <OperatingModelSection />
-      <ReplenishmentSection />
-      <GodownOperationsSection />
-      <ChainInventorySection />
-      <DesktopDashboardSection />
-      <TeamAccessSection />
-      <ComparisonSection />
-      <WhyChooseSection />
-      <ROICalculatorSection />
-      <PricingSection />
-      <OffersSection />
-      <SecurityTrustSection />
-      <FAQSection />
-      <GetStartedSection />
-      <Footer />
-    </main>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      {/* Content stays visible if scripts never run */}
+      <noscript>
+        <style>{`[data-a]{opacity:1!important;transform:none!important}.story,.hz{height:auto}.pin{position:relative;height:auto}`}</style>
+      </noscript>
+      <div dangerouslySetInnerHTML={{ __html: HOME_MARKUP }} />
+      <Script src="/home.js" strategy="afterInteractive" />
+    </>
   );
 }

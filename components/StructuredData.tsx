@@ -4,7 +4,8 @@ export default function StructuredData() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "VignyX",
+    name: "VignyX Labs",
+    alternateName: "VignyX",
     legalName: COMPANY_NAME,
     url: SITE_URL,
     address: {
@@ -20,6 +21,7 @@ export default function StructuredData() {
       "@type": "ContactPoint",
       email: CONTACT_EMAIL,
       contactType: "customer support",
+      telephone: "+91-9515585898",
       areaServed: "IN",
     },
   };
@@ -33,13 +35,7 @@ export default function StructuredData() {
     operatingSystem: "Web, Android",
     description:
       "AI-powered cloud platform for Indian pharmacies, pharmacy chains, hospitals, godowns, distributors, C&F agents and pharma companies — billing, stock, AI bill reading, purchasing, payments and GST.",
-    offers: {
-      "@type": "AggregateOffer",
-      priceCurrency: "INR",
-      lowPrice: "999",
-      highPrice: "5999",
-      offerCount: "6",
-    },
+    areaServed: "IN",
   };
 
   return (
