@@ -37,6 +37,23 @@ export default function SiteFooter() {
               <li><a href="/delete-account">Delete account</a></li>
             </ul>
           </div>
+          <div className="sw">
+            <h4>Software for</h4>
+            <ul>
+              <li><a href="/pharmacy-billing-software">Pharmacy billing software</a></li>
+              <li><a href="/medical-store-software">Medical store software</a></li>
+              <li><a href="/pharmacy-chain-software">Pharmacy chain software</a></li>
+              <li><a href="/hospital-pharmacy-software">Hospital pharmacy software</a></li>
+              <li><a href="/pharma-distributor-software">Pharma distribution software</a></li>
+              <li><a href="/cnf-agent-software">C&amp;F agent software</a></li>
+              <li><a href="/pharma-company-software">Pharma company software</a></li>
+              <li><a href="/godown-inventory-software">Godown inventory software</a></li>
+              <li><a href="/pharmacy-inventory-management-software">Pharmacy inventory software</a></li>
+              <li><a href="/pharmacy-purchase-bill-scanner">Purchase bill scanner</a></li>
+              <li><a href="/pharma-expiry-claim-software">Expiry &amp; claim software</a></li>
+              <li><a href="/medicine-order-app-for-retailers">Medicine order app</a></li>
+            </ul>
+          </div>
           <div>
             <h4>Help</h4>
             <ul>

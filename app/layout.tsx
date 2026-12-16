@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   title: {
-    default: "VignyX Labs: Pharmacy Billing Software & Pharma ERP for India",
+    default: "VignyX Labs: Pharmacy Billing & Medical Store Software, Pharma ERP",
     template: "%s | VignyX Labs",
   },
   description:
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "VignyX Labs: Pharmacy Billing Software & Pharma ERP for India",
+    title: "VignyX Labs: Pharmacy Billing & Medical Store Software, Pharma ERP",
     description:
       "Billing, stock, AI bill reading, purchasing, payments and GST — one connected cloud for Indian pharmacies, chains, hospitals and the pharma supply chain.",
     url: SITE_URL,
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "VignyX Labs: Pharmacy Billing Software & Pharma ERP for India",
+    title: "VignyX Labs: Pharmacy Billing & Medical Store Software, Pharma ERP",
     description:
       "Billing, stock, AI bill reading, purchasing, payments and GST — one connected cloud for pharmacies and the pharma supply chain.",
     images: ["/og-image.png"],

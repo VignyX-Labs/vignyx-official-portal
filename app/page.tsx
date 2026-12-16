@@ -6,12 +6,20 @@ import { HOME_FAQ } from "@/lib/data/homeFaq";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "VignyX Labs: Pharmacy Billing Software & Pharma ERP for India",
+    absolute: "VignyX Labs: Pharmacy Billing & Medical Store Software, Pharma ERP",
   },
   description:
-    "VignyX Labs is pharmacy billing software and a pharma ERP for India: GST billing, medical store inventory by batch and expiry, AI supplier bill reader, purchase orders, distributor payments and GSTR-1. For retail pharmacies, chains, hospitals, godowns, distributors, C&F agents and pharma companies.",
+    "VignyX Labs makes pharmacy software and pharma ERP for India: GST pharmacy billing, medical store software, pharmacy management with batch and expiry stock, an AI purchase bill scanner, distributor payments and GSTR-1. For medical stores, pharmacy chains, hospitals, godowns, distributors, C&F agents and pharma companies.",
   keywords: [
     "pharmacy billing software",
+    "medical store software",
+    "pharmacy management software",
+    "medical software",
+    "pharma software",
+    "chemist software",
+    "medical ERP",
+    "pharma distribution software",
+    "CFA software",
     "medical store software",
     "pharmacy software India",
     "pharma ERP",

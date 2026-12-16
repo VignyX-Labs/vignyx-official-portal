@@ -1,0 +1,538 @@
+export type SeoPage = {
+  slug: string;
+  /** <title> text (the layout adds " | VignyX Labs") */
+  title: string;
+  description: string;
+  keywords: string[];
+  tag: string;
+  h1: string;
+  intro: string[];
+  /** short label used in nav and related links */
+  label: string;
+  forWho: string[];
+  features: [string, string][];
+  steps: [string, string][];
+  faq: [string, string][];
+  related: string[];
+};
+
+export const SEO_PAGES: SeoPage[] = [
+  {
+    slug: "pharmacy-billing-software",
+    label: "Pharmacy billing software",
+    title: "Pharmacy Billing Software in India with GST & AI Bill Reader",
+    description:
+      "VignyX is GST pharmacy billing software for Indian medical stores. Bill strips and loose tablets in seconds, sell the oldest expiry batch first, send bills on WhatsApp and read supplier bills with AI. Free first month.",
+    keywords: [
+      "pharmacy billing software",
+      "pharmacy billing software India",
+      "GST billing software for pharmacy",
+      "medical billing software",
+      "pharmacy POS software",
+      "chemist billing software",
+    ],
+    tag: "Pharmacy billing software",
+    h1: "Pharmacy billing software that bills in seconds and never sells an expired strip.",
+    intro: [
+      "VignyX is GST pharmacy billing software built in India for medical stores, chemists and pharmacy chains. Search a medicine, pick strips or loose tablets, and the bill is ready with GST, HSN and the oldest expiry batch chosen for you. Send it to the customer on WhatsApp in one tap.",
+      "Billing is only the start. Every bill updates stock by batch and expiry, low stock turns into an order for your distributor, supplier bills are read by AI instead of typed, and GSTR-1 is ready for your accountant at the end of the month.",
+    ],
+    forWho: ["Medical stores and chemists", "Pharmacies with one or two shops", "Pharmacy chains", "Hospital pharmacy counters"],
+    features: [
+      ["Fast GST billing", "Strips and loose tablets, GST and HSN on every line, keyboard shortcuts on the web and a quick counter screen on Android."],
+      ["Oldest expiry batch first", "FEFO selection picks the batch that expires first, so short-dated stock is sold before it becomes a loss."],
+      ["Bills on WhatsApp", "Send the bill to the customer's WhatsApp instead of printing, or print when you need to."],
+      ["Schedule H, H1 and X register", "Capture prescription and doctor details at the counter for scheduled drugs."],
+      ["Udhaar and customer credit", "Track credit sales, part payments and reminders for regular customers."],
+      ["AI supplier bill reader", "Upload a photo, PDF or Excel bill and VignyX fills the purchase entry with batch, expiry, rate, MRP and GST."],
+      ["Missed sales", "Note medicines customers asked for that you did not have, then order them."],
+      ["GST reports", "GSTR-1 export, sales and purchase registers and input tax credit for your accountant."],
+    ],
+    steps: [
+      ["Tell us about your shop", "Share your business type and city. We set up your account the same day."],
+      ["We move your data", "Medicines, stock and parties from your old software or Excel, done by our team."],
+      ["Start billing", "Bill on the Android app at the counter or on the web at your desk with the same account."],
+    ],
+    faq: [
+      ["What is the best pharmacy billing software in India?", "The best pharmacy billing software bills strips and loose tablets with GST, sells the oldest expiry batch first, keeps the Schedule H register, tracks udhaar, alerts you before medicines expire and reads supplier bills for you. VignyX does all of this on Android and the web."],
+      ["Can I bill loose tablets as well as strips?", "Yes. You can sell full strips or individual tablets, and stock is reduced correctly in both cases."],
+      ["Does VignyX print bills?", "Yes. You can print a bill or send it on WhatsApp. A printer is optional."],
+      ["Is VignyX pharmacy billing software GST compliant?", "Yes. Every bill carries GST and HSN, purchases calculate input tax credit, and you can export GSTR-1."],
+      ["How much does the pharmacy billing software cost?", "Pricing depends on your business type, locations and users. Contact us and we'll send a plan that fits, usually the same day. Your first month is free."],
+    ],
+    related: ["medical-store-software", "pharmacy-inventory-management-software", "pharmacy-purchase-bill-scanner", "pharmacy-chain-software"],
+  },
+  {
+    slug: "medical-store-software",
+    label: "Medical store software",
+    title: "Medical Store Software & Medical Shop Billing App for India",
+    description:
+      "Medical store software for Indian chemists: GST billing, stock by batch and expiry, expiry alerts on WhatsApp, distributor orders and payments, and an Android medical shop billing app. Free first month.",
+    keywords: [
+      "medical store software",
+      "medical shop software",
+      "medical shop billing app",
+      "medical store billing software",
+      "chemist software",
+      "pharmacy management software India",
+    ],
+    tag: "Medical store software",
+    h1: "Medical store software for the counter, the shelf and the distributor.",
+    intro: [
+      "Running a medical shop means billing fast, keeping track of hundreds of batches, chasing expiry returns and paying many distributors on time. VignyX puts all of that in one medical store software that works on your Android phone and your computer.",
+      "No registers, no typing supplier bills line by line and no surprises when a medicine runs out or expires. VignyX tells you what to order, what to return and what you owe, every day.",
+    ],
+    forWho: ["Single medical shops", "Two-shop owners", "Chemists moving off paper or old desktop software", "New pharmacies opening this year"],
+    features: [
+      ["Medical shop billing app", "Bill from an Android phone or tablet at the counter, with the same data on the web."],
+      ["Stock by batch, expiry and rack", "Know exactly where every strip sits and when it expires."],
+      ["Expiry and low-stock alerts on WhatsApp", "Rules per medicine, with a daily report so nothing slips."],
+      ["One-tap distributor orders", "Your running-low list becomes an order for your usual distributor, shared on WhatsApp."],
+      ["Distributor payments and dues", "Bills, payments, credit notes and due dates worked out from credit days."],
+      ["Expiry returns", "Find short-dated stock early, return it on time and track the credit until it is settled."],
+      ["Barcode and label scanning", "Scan barcodes, supplier bills and medicine labels with the phone camera."],
+      ["Night mode and a modern app", "Swipe-card home, floating tab bar and night mode for long shifts."],
+    ],
+    steps: [
+      ["Book a free demo", "See VignyX with your own medicines on a 15-minute WhatsApp call."],
+      ["Free setup and migration", "Our team brings over your stock and parties."],
+      ["Run your shop from your phone", "Billing, stock, orders and dues in one app."],
+    ],
+    faq: [
+      ["Which is the best software for a medical shop in India?", "Look for software that handles GST billing, batch and expiry stock, expiry alerts, distributor orders and payments, and works on your phone. VignyX covers all of these and reads supplier bills with AI."],
+      ["Can I run my medical store from my phone?", "Yes. The VignyX Android app covers billing, stock, orders and reports, and the web app gives you the same data on a computer."],
+      ["Do I need a computer or special hardware?", "No. An Android phone or tablet is enough. A barcode scanner or printer is optional."],
+      ["Can I move from my current software?", "Yes. Our team moves your medicines, stock and parties, free for our first 100 customers."],
+    ],
+    related: ["pharmacy-billing-software", "pharmacy-inventory-management-software", "pharmacy-purchase-bill-scanner", "hospital-pharmacy-software"],
+  },
+  {
+    slug: "pharmacy-inventory-management-software",
+    label: "Pharmacy inventory software",
+    title: "Pharmacy Inventory Management Software: Batch, Expiry & Reorder",
+    description:
+      "Pharmacy inventory management software that tracks every medicine by batch, expiry and rack, forecasts stock-outs, flags dead stock and reconciles physical counts with maker-checker approval.",
+    keywords: [
+      "pharmacy inventory management software",
+      "pharmacy stock management software",
+      "medicine inventory software",
+      "expiry management software",
+      "pharmacy stock software",
+    ],
+    tag: "Pharmacy inventory management",
+    h1: "Pharmacy inventory software that knows your stock better than the register ever did.",
+    intro: [
+      "Medicine stock is not just a number. It is batches, expiry dates, racks, free units and returns. VignyX tracks every strip by batch and expiry, picks the oldest batch first, and tells you what to reorder before the shelf is empty.",
+      "When you count stock, counts never change the books until an owner reviews them. Every adjustment has a reason code and a name, so you always know who changed what.",
+    ],
+    forWho: ["Medical stores", "Pharmacy chains and godowns", "Hospital pharmacy stores", "Distributors and C&F agents"],
+    features: [
+      ["Batch, expiry and rack tracking", "Every unit is tied to a batch, an expiry date and a location."],
+      ["FEFO picking", "The batch that expires first is always picked first."],
+      ["Stock-out risk and reorder", "Forecasts from your real sales and distributor lead times."],
+      ["Slow and dead stock", "See what isn't moving before it expires on the shelf."],
+      ["Physical counts that reconcile", "Count a location on the phone, review the differences, then post."],
+      ["Maker-checker adjustments", "Staff request a change, the owner approves or rejects it, with reason codes."],
+      ["Stock buckets", "Good, reserved, expired, damaged and quarantine stock kept apart."],
+      ["Ledger vs inventory", "See any gap between your stock ledger and what is on the shelves."],
+    ],
+    steps: [
+      ["Import opening stock", "From Excel or your old software, by our team."],
+      ["Scan bills as they arrive", "The AI bill reader keeps stock in step with every purchase."],
+      ["Act on alerts", "Reorder, return or move stock when VignyX warns you."],
+    ],
+    faq: [
+      ["How does VignyX reduce expiry losses?", "It sells the oldest expiry batch first, alerts you before batches expire and tracks expiry returns until the credit note arrives."],
+      ["Can staff change stock without approval?", "Not if you don't want them to. With maker-checker, staff request adjustments and the owner approves them."],
+      ["Does it forecast what to order?", "Yes. VignyX looks at your sales and lead times to show stock-out risk and suggest order quantities."],
+      ["Can I track stock in several godowns?", "Yes. Stock is held per location, and you can move it between godowns with a transfer challan."],
+    ],
+    related: ["godown-inventory-software", "pharmacy-chain-software", "medical-store-software", "cnf-agent-software"],
+  },
+  {
+    slug: "pharmacy-chain-software",
+    label: "Pharmacy chain software",
+    title: "Pharmacy Chain Software: Multi-Store Billing, Godown & Transfers",
+    description:
+      "Pharmacy chain management software for 3 to 100+ branches: group dashboard, branch stock requests, central godown with FEFO picking, tracked dispatch, chain-wide stock search and central purchasing.",
+    keywords: [
+      "pharmacy chain software",
+      "pharmacy chain management software",
+      "multi store pharmacy software",
+      "multi branch pharmacy software",
+      "retail pharmacy chain ERP",
+    ],
+    tag: "Pharmacy chain software",
+    h1: "Pharmacy chain software that runs every branch and godown as one business.",
+    intro: [
+      "Growing from one shop to many breaks most pharmacy software. VignyX was built for chains from the start: every branch, godown and user works on the same stock, with a group dashboard for the owner.",
+      "Branches ask for what is running low, the godown approves and picks the oldest expiry first, dispatch is tracked until it arrives, and you can find any medicine across the whole chain in one search.",
+    ],
+    forWho: ["Pharmacy chains with 3 to 100+ branches", "Owners with a central godown", "Franchise and managed-shop networks", "Hospital groups with several pharmacies"],
+    features: [
+      ["Group dashboard", "Sales, stock and dues for every branch in one view."],
+      ["Stock requests and transfers", "Requisition, approval, dispatch and receipt, batch by batch."],
+      ["FEFO picking at the godown", "The oldest expiry batch is picked first, every time."],
+      ["Find stock anywhere", "Search a medicine and see every branch and godown."],
+      ["Central buying", "Branch demand rolls up into one purchase plan."],
+      ["Staff by branch", "Each login sees only its branch and the modules it needs."],
+      ["Financial year by branch", "Drill into any shop's GST and sales."],
+      ["Managed shops", "Shops inherit your low-stock levels and expiry window."],
+    ],
+    steps: [
+      ["Map your chain", "We set up branches, godowns, users and permissions with you."],
+      ["Move stock and parties", "Our team migrates each location's data."],
+      ["Run the chain from one screen", "Dashboard on the web, billing and requests on Android."],
+    ],
+    faq: [
+      ["How many branches can VignyX handle?", "From three branches to more than a hundred, each with its own stock, users and GST."],
+      ["Can branches request stock from a central godown?", "Yes. Branches raise requests with suggested quantities, the godown approves all or part, picks oldest expiry first and dispatches with tracking."],
+      ["Can I see stock across all branches?", "Yes. One search shows a medicine's stock at every branch and godown."],
+      ["Is pricing per branch?", "Plans are set for your number of locations and users. Contact us for a quote."],
+    ],
+    related: ["godown-inventory-software", "pharmacy-inventory-management-software", "hospital-pharmacy-software", "pharmacy-billing-software"],
+  },
+  {
+    slug: "hospital-pharmacy-software",
+    label: "Hospital pharmacy software",
+    title: "Hospital Pharmacy Software: Ward Issues, Batch Tracing & Audit",
+    description:
+      "Hospital pharmacy management software for hospitals and nursing homes: counter billing, ward and department issues, requisitions, batch traceability, expiry and recall handling, purchase to GRN and a full audit trail.",
+    keywords: [
+      "hospital pharmacy software",
+      "hospital pharmacy management system",
+      "nursing home pharmacy software",
+      "hospital store inventory software",
+      "hospital medicine inventory",
+    ],
+    tag: "Hospital pharmacy software",
+    h1: "Hospital pharmacy software that traces every batch from purchase to ward.",
+    intro: [
+      "Hospital pharmacies bill patients at the counter and issue medicines to wards and departments at the same time. VignyX handles both, with every batch traced from the supplier's bill to the ward that used it.",
+      "Wards raise requisitions, the store approves them, and every issue, approval and adjustment is recorded with a name and time for audits.",
+    ],
+    forWho: ["Hospital pharmacies", "Nursing homes and clinics with a pharmacy", "Hospital central stores", "Hospital groups"],
+    features: [
+      ["Counter billing and ward issues", "Patients at the counter and issues to wards from one system."],
+      ["Department requisitions", "Wards ask, the store approves all or part."],
+      ["Batch traceability", "See which batch went where, and when."],
+      ["Expiry and recalls", "Find and pull affected batches fast when a recall comes in."],
+      ["Purchase to GRN", "Purchase orders, receiving and supplier bills checked against each other."],
+      ["Full audit trail", "Who issued, approved and adjusted, on every record."],
+      ["AI supplier bill reader", "Supplier bills read into GRN entries instead of typed."],
+      ["Reports in Excel and PDF", "Consumption, stock, expiry and purchase reports."],
+    ],
+    steps: [
+      ["Set up stores and wards", "We configure your pharmacy, stores and departments."],
+      ["Bring in stock", "Opening stock by batch and expiry, imported by our team."],
+      ["Go live", "Counter, wards and store on the same system from day one."],
+    ],
+    faq: [
+      ["Can VignyX handle ward and department issues?", "Yes. Departments raise requisitions and the pharmacy store approves and issues them by batch."],
+      ["Can we trace a batch for a recall?", "Yes. You can see every place a batch was received, stored, sold or issued."],
+      ["Is there an audit trail?", "Yes. Every issue, approval and stock adjustment records who did it and when."],
+      ["Does it work for a small nursing home?", "Yes. Plans are set for your size. Contact us for a quote."],
+    ],
+    related: ["pharmacy-inventory-management-software", "pharmacy-chain-software", "pharmacy-billing-software", "godown-inventory-software"],
+  },
+  {
+    slug: "pharma-distributor-software",
+    label: "Pharma distributor software",
+    title: "Pharma Distribution Software for Distributors & Stockists in India",
+    description:
+      "Pharma distributor and stockist software: free retailer ordering, GST invoices and dispatch, schemes and free units, returns and credit notes, collections and purchasing from C&F agents and pharma companies.",
+    keywords: [
+      "pharma distribution software",
+      "pharma distributor software",
+      "medicine distributor app",
+      "pharma stockist software",
+      "pharmaceutical distribution software",
+      "medicine wholesale software",
+      "pharma wholesale billing software",
+    ],
+    tag: "Pharma distributor software",
+    h1: "Pharma distribution software where your retailers order from you, for free.",
+    intro: [
+      "Distributors and stockists sit in the middle of the medicine chain, buying from C&F agents and companies and selling to hundreds of pharmacies. VignyX connects both sides on one platform.",
+      "Retail pharmacies on VignyX can order from you directly at no cost to them. You invoice with GST, dispatch, run schemes, handle expiry and breakage returns and collect what you're owed, then buy from your C&F agents in the same system.",
+    ],
+    forWho: ["Pharma distributors", "Stockists and super-stockists", "Medicine wholesalers", "Sub-distributors"],
+    features: [
+      ["Retailer orders", "Pharmacies order from you on VignyX for free."],
+      ["GST invoices and dispatch", "Invoices, routes and delivery status in one place."],
+      ["Schemes and free units", "Offers per product and per retailer."],
+      ["Returns and credit notes", "Expiry and breakage returns, credited correctly."],
+      ["Collections", "Outstanding by retailer, with reminders."],
+      ["Company purchasing", "Order from C&F agents and companies."],
+      ["Batch stock by location", "Every batch in every godown, soonest expiry first."],
+      ["AI bill reader for purchases", "Company and C&F invoices read into stock automatically."],
+    ],
+    steps: [
+      ["Set up your retailers and products", "Our team imports parties, products and opening stock."],
+      ["Invite your retailers", "They order from you on VignyX at no cost."],
+      ["Invoice, dispatch and collect", "Everything from order to payment in one flow."],
+    ],
+    faq: [
+      ["Do my retailers have to pay to order from me?", "No. Retail pharmacies can order from you on VignyX for free."],
+      ["Can I run schemes and free units?", "Yes. Set schemes and free units per product and per retailer."],
+      ["Can I buy from C&F agents in the same system?", "Yes. Purchasing from C&F agents and pharma companies is built in, and their bills can be read by AI."],
+      ["How do returns work?", "Expiry and breakage returns create credit notes against the right invoice and batch."],
+    ],
+    related: ["cnf-agent-software", "pharma-company-software", "godown-inventory-software", "pharmacy-purchase-bill-scanner"],
+  },
+  {
+    slug: "cnf-agent-software",
+    label: "C&F agent software",
+    title: "C&F Agent Software (CFA / CNF Software) for Pharma",
+    description:
+      "C&F agent software for pharma carrying and forwarding agents: company bill to stock, distributor orders and dispatch with tax invoice on WhatsApp, returns at the paid price, claims and credits, batch transfers, maker-checker and reconciliation.",
+    keywords: [
+      "C&F agent software",
+      "CNF software",
+      "carrying and forwarding agent software",
+      "pharma C&F software",
+      "C&F billing software",
+      "CFA software pharma",
+    ],
+    tag: "C&F agent software",
+    h1: "C&F software that does what pharma C&F agents actually do.",
+    intro: [
+      "Most software treats a C&F agent like a big pharmacy. VignyX has a dedicated C&F workspace, built with C&F agents, that follows the real flow: the company's bill, stock by batch, distributor orders, dispatch, returns, claims and reconciliation.",
+      "It runs on phone and web with the same pages and numbers, handles one or many principal companies, and keeps every rupee of claims and credits accounted for.",
+    ],
+    forWho: ["Pharma C&F agents (CFAs)", "Carrying and forwarding agents for one or many companies", "Super-stockists working like C&Fs", "Regional pharma warehouses"],
+    features: [
+      ["Stock in three ways", "Manual entry, Excel import or invoice scan, tied to the company's bill and locked once posted."],
+      ["Orders, dispatch and tax invoice", "Distributor orders with schemes and stock hints; tax invoice, challan and packing list, sent on WhatsApp."],
+      ["Returns at the paid price", "Credit what the distributor actually paid after discount and free units. A dispatch line can't be returned twice."],
+      ["Claims and credits", "Expiry, damage, recall, short-supply and rate claims from draft to credit note, with photos and PDFs."],
+      ["Batch stock and transfers", "Every batch in every location, soonest expiry first, with transfer challans between godowns."],
+      ["Maker-checker adjustments", "Staff request, owners approve, with reason codes and full history."],
+      ["Reconciliation", "Physical counts per location, ledger vs inventory and stock buckets."],
+      ["Intelligence and alerts", "Stock-out risk, slow and dead stock, expiry risk, demand forecasting and a daily report on WhatsApp, email or SMS."],
+    ],
+    steps: [
+      ["Set up companies and godowns", "Principal companies, locations, products and distributors."],
+      ["Post company bills", "By hand, from Excel or by scanning the invoice."],
+      ["Dispatch, return, claim, reconcile", "The full C&F cycle on phone and web."],
+    ],
+    faq: [
+      ["Is there software made for C&F agents?", "Yes. VignyX has a dedicated C&F workspace covering company bills, distributor orders, dispatch with tax invoice, returns, claims, transfers and reconciliation."],
+      ["Can one C&F handle several pharma companies?", "Yes. Stock, orders, returns and reports are kept per principal company."],
+      ["How are distributor returns valued?", "At the price the distributor actually paid after discounts and free units, and each dispatch line can only be returned once."],
+      ["Does it track claims with the company?", "Yes. Expiry, damage, recall, short-supply and rate claims are tracked from draft to credit note, with documents attached."],
+      ["Does it work on mobile?", "Yes. The C&F workspace runs on the Android app and the web with the same pages and numbers."],
+    ],
+    related: ["pharma-distributor-software", "pharma-company-software", "godown-inventory-software", "pharmacy-inventory-management-software"],
+  },
+  {
+    slug: "pharma-company-software",
+    label: "Pharma company software",
+    title: "Pharma Company Software: Network Stock, Schemes & Expiry Recovery",
+    description:
+      "Software for pharma manufacturers and brand owners selling through C&F agents and distributors: network stock and sales view, batch tracing, schemes and claims, near-expiry recovery and partner reports.",
+    keywords: [
+      "pharma company software",
+      "pharma ERP",
+      "pharmaceutical ERP India",
+      "pharma marketing company software",
+      "pharma supply chain software",
+    ],
+    tag: "Pharma company software",
+    h1: "See your medicines all the way down the supply chain.",
+    intro: [
+      "Pharma companies sell through C&F agents and distributors, and usually lose sight of stock once it leaves the factory. With VignyX, the C&Fs and distributors you work with run on the same platform, so you can see stock and sales across your network.",
+      "Run schemes, reconcile claims, trace every batch and find near-expiry stock anywhere in the chain before it turns into a write-off.",
+    ],
+    forWho: ["Pharma manufacturers", "Pharma marketing and brand companies", "Third-party manufacturing brands", "Nutraceutical and OTC brands"],
+    features: [
+      ["Network view", "Stock and sales across your C&Fs and distributors."],
+      ["Stock tracing", "Follow every batch down the chain."],
+      ["Schemes and claims", "Run schemes and reconcile claims with partners."],
+      ["Expiry recovery", "Find near-expiry stock anywhere in the network."],
+      ["Partner links", "Work with C&Fs and distributors on one platform."],
+      ["Reports by product", "Stock and sales across partners, by product and financial year."],
+    ],
+    steps: [
+      ["Link your partners", "Your C&F agents and distributors join or are already on VignyX."],
+      ["See the network", "Stock, sales and expiry across partners in one place."],
+      ["Act early", "Move stock, run schemes and recover near-expiry batches."],
+    ],
+    faq: [
+      ["Can a pharma company see stock at its C&F agents and distributors?", "Yes, for partners linked to you on VignyX, you can see stock and sales by product."],
+      ["Does VignyX help with recalls?", "Yes. Batch tracing shows where a batch went across linked partners."],
+      ["Is this a full manufacturing ERP?", "VignyX focuses on distribution: stock, sales, schemes, claims and expiry across your network. Contact us to discuss your setup."],
+    ],
+    related: ["cnf-agent-software", "pharma-distributor-software", "pharmacy-chain-software", "godown-inventory-software"],
+  },
+  {
+    slug: "godown-inventory-software",
+    label: "Godown inventory software",
+    title: "Godown & Warehouse Inventory Software for Pharma",
+    description:
+      "Pharma godown and warehouse inventory software: stock by rack and batch, FEFO picking, demand board from every shop, in-transit tracking, transfer challans, managed shops and slow-stock alerts.",
+    keywords: [
+      "godown inventory software",
+      "pharma warehouse software",
+      "medicine warehouse management software",
+      "pharma godown management",
+      "warehouse stock software India",
+    ],
+    tag: "Godown & warehouse software",
+    h1: "Godown inventory software for medicine warehouses that supply many shops.",
+    intro: [
+      "A pharma godown has to know where every strip is, pick the right batch and get it to the right shop. VignyX tracks stock by rack and batch, always picks the oldest expiry first and follows every dispatch until it's received.",
+      "Shops linked to your godown share their running-low lists on a demand board, inherit your stock levels and expiry window, and receive stock that updates their books instantly.",
+    ],
+    forWho: ["Central godowns for pharmacy chains", "Regional pharma warehouses", "Distributor and C&F godowns", "Hospital central stores"],
+    features: [
+      ["Stock by rack and batch", "Know where every strip sits."],
+      ["FEFO picking", "Oldest expiry is always picked first."],
+      ["Demand board", "Running-low lists from every shop in one place."],
+      ["In-transit tracking", "Dispatched, in transit and received."],
+      ["Transfer challans", "Move stock between godowns with a proper challan."],
+      ["Managed shops", "Shops inherit your low-stock levels and expiry window."],
+      ["Slow stock", "See what isn't moving before it expires."],
+      ["Reconciliation", "Physical counts per location with owner review."],
+    ],
+    steps: [
+      ["Map racks and locations", "Set up godowns, racks and the shops you supply."],
+      ["Load stock by batch", "Imported by our team or scanned from bills."],
+      ["Pick, dispatch, track", "From request to receipt, batch by batch."],
+    ],
+    faq: [
+      ["Does VignyX support FEFO picking?", "Yes. The batch with the earliest expiry is always suggested first."],
+      ["Can I track stock in transit?", "Yes. Every dispatch shows as dispatched, in transit and received, and receipt records short or damaged items."],
+      ["Can I run several godowns?", "Yes. Stock is held per location, with transfer challans between them."],
+    ],
+    related: ["pharmacy-chain-software", "pharmacy-inventory-management-software", "cnf-agent-software", "pharma-distributor-software"],
+  },
+  {
+    slug: "pharmacy-purchase-bill-scanner",
+    label: "Purchase bill scanner",
+    title: "Purchase Bill Scanner for Pharmacy: AI Bill Scanning to Stock",
+    description:
+      "Stop typing supplier bills. VignyX's AI reads pharmacy purchase invoices from a photo, PDF or Excel, fills batch, expiry, rate, MRP, GST and HSN, checks them against your purchase order and blocks duplicate bills.",
+    keywords: [
+      "purchase bill scanner for pharmacy",
+      "AI bill scanning medical store",
+      "AI invoice reader for pharmacy",
+      "pharmacy purchase entry automation",
+      "medicine bill scanner",
+      "purchase invoice OCR pharmacy",
+      "supplier bill entry software",
+    ],
+    tag: "AI Bill Reader",
+    h1: "Upload the supplier bill. VignyX does the typing.",
+    intro: [
+      "Typing a 40-line distributor bill takes time and invites mistakes in batch numbers, expiry dates and rates. VignyX reads the bill for you from a photo, a PDF or an Excel file, from any distributor.",
+      "Each line is matched to your medicines and your purchase order. Rate changes, short supply and duplicate invoices are flagged, and the payment due date is booked from the distributor's credit days. You check and confirm.",
+    ],
+    forWho: ["Busy pharmacies buying from many distributors", "Pharmacy chains and godowns", "Distributors buying from C&F agents", "C&F agents posting company bills"],
+    features: [
+      ["Reads any format", "Photo, PDF or Excel. Learns each distributor's layout."],
+      ["Every field that matters", "Batch, expiry, quantity, free units, rate, MRP, GST, HSN and discount."],
+      ["Checks against your order", "Short supply, wrong rate or MRP changes are flagged."],
+      ["Never guesses", "If a rate or GST can't be read with confidence, it asks you instead of guessing."],
+      ["Stops duplicate bills", "Same invoice, same supplier, same financial year is caught."],
+      ["Books the payment due", "Due date from the distributor's credit days."],
+    ],
+    steps: [
+      ["Snap or upload", "Take a photo of the bill or upload the PDF or Excel."],
+      ["Review the lines", "Matched items, flags and totals on one screen."],
+      ["Confirm", "Stock, purchase and dues update together."],
+    ],
+    faq: [
+      ["Which bill formats does the AI read?", "Photos, PDFs and Excel files from any distributor."],
+      ["How accurate is it?", "It checks totals against the printed bill and flags anything it is unsure about. It never guesses a rate or GST, and you confirm before stock is posted."],
+      ["Does it work with my distributors' layouts?", "Yes. It learns each distributor's layout as you use it."],
+      ["Is the AI bill reader in every plan?", "It is included in plans for pharmacies that buy from many distributors. Contact us for the right plan."],
+    ],
+    related: ["pharmacy-billing-software", "pharmacy-inventory-management-software", "medical-store-software", "pharma-distributor-software"],
+  },
+  {
+    slug: "pharma-expiry-claim-software",
+    label: "Expiry & claim software",
+    title: "Pharma Expiry, Breakage & Claim Management Software",
+    description:
+      "Track pharma expiry, breakage, damage, recall, short-supply and rate claims from draft to credit note. Catch near-expiry stock early, return it inside the window and reconcile every credit.",
+    keywords: [
+      "pharma expiry claim software",
+      "expiry and breakage claim software",
+      "expiry return management",
+      "pharma claims management",
+      "near expiry stock management",
+    ],
+    tag: "Expiry & claims",
+    h1: "Pharma expiry and claim software that gets every rupee back.",
+    intro: [
+      "Expired and damaged medicines are money waiting to be recovered, but claims usually live in files and WhatsApp chats until they're forgotten. VignyX tracks every expiry, breakage, recall, short-supply and rate claim from draft to credit note.",
+      "It also stops the problem earlier: near-expiry batches are flagged while the return window is still open, so you return them on time instead of writing them off.",
+    ],
+    forWho: ["Retail pharmacies returning expiry to distributors", "Distributors claiming from C&F agents and companies", "C&F agents settling with principal companies", "Pharma companies reconciling partner claims"],
+    features: [
+      ["Every kind of claim", "Expiry, damage, recall, short-supply and rate claims in one list."],
+      ["Draft to credit note", "Each claim moves from draft to submitted, accepted and credited, with nothing lost."],
+      ["Documents attached", "Photos and PDFs saved on the claim as proof."],
+      ["Return windows and return-by dates", "Per-company return windows, so you know the last day to send stock back."],
+      ["Expiry risk early", "Batches nearing expiry flagged months ahead, with alerts on WhatsApp."],
+      ["Returns at the paid price", "Credit what was actually paid after discount and free units. A line can't be returned twice."],
+      ["Credit tracking", "Follow every return until the credit note is settled."],
+      ["Stock buckets", "Expired, damaged and quarantine stock kept apart from saleable stock."],
+    ],
+    steps: [
+      ["Spot it early", "Expiry risk and alerts show what to return and by when."],
+      ["Raise the claim", "Pick the batches, attach photos or PDFs and send."],
+      ["Reconcile the credit", "Match the credit note to the claim and close it."],
+    ],
+    faq: [
+      ["What claims can VignyX track?", "Expiry, damage or breakage, recall, short-supply and rate-difference claims."],
+      ["Does it warn me before stock expires?", "Yes. Expiry risk shows batches nearing expiry and their return-by dates, and alerts can come on WhatsApp."],
+      ["How are returns valued?", "At the price actually paid after discounts and free units, and the same line can't be returned twice."],
+      ["Can I attach proof to a claim?", "Yes. Photos and PDFs are saved on each claim."],
+    ],
+    related: ["cnf-agent-software", "pharma-distributor-software", "pharmacy-inventory-management-software", "pharma-company-software"],
+  },
+  {
+    slug: "medicine-order-app-for-retailers",
+    label: "Medicine order app",
+    title: "Medicine Order App for Retailers & WhatsApp Orders to Distributors",
+    description:
+      "A medicine ordering app for retail pharmacies and distributors: running-low lists become orders in one tap, shared on WhatsApp or placed directly with your distributor on VignyX for free.",
+    keywords: [
+      "medicine order app for retailers",
+      "WhatsApp medicine order",
+      "pharmacy ordering app",
+      "B2B medicine ordering app",
+      "order medicines from distributor app",
+    ],
+    tag: "Medicine ordering",
+    h1: "A medicine order app that turns your running-low list into an order in one tap.",
+    intro: [
+      "Most pharmacies still order by calling distributors one by one or typing lists on WhatsApp. VignyX already knows what is running low from your sales, so the order is ready before you think of it.",
+      "Send it to your usual distributor on WhatsApp in one tap, or order directly from distributors on VignyX at no cost. Distributors receive the order, invoice it and dispatch it in the same system.",
+    ],
+    forWho: ["Retail pharmacies and chains", "Distributors and stockists taking retailer orders", "C&F agents ordering from companies", "Hospital pharmacy stores"],
+    features: [
+      ["Running-low list", "Built from your sales and stock levels, with suggested quantities."],
+      ["One-tap WhatsApp orders", "Share the order with your distributor on WhatsApp."],
+      ["Order directly on VignyX", "Pharmacies order from distributors on VignyX for free."],
+      ["Forecast suggestions", "Quantities based on demand and lead times."],
+      ["Every order tracked", "Placed, confirmed, dispatched and received."],
+      ["Bill matched to the order", "When the bill arrives, the AI bill reader checks it against what you ordered."],
+    ],
+    steps: [
+      ["See what's running low", "VignyX builds the list from your sales."],
+      ["Send the order", "On WhatsApp or directly to a distributor on VignyX."],
+      ["Receive and check", "The supplier bill is read and matched to your order."],
+    ],
+    faq: [
+      ["Is it free for retailers to order from distributors?", "Yes. Retail pharmacies can order from distributors on VignyX for free."],
+      ["Can I still order on WhatsApp?", "Yes. Any order can be shared on WhatsApp in one tap."],
+      ["How does it know what to order?", "From your sales, current stock, low-stock levels and distributor lead times."],
+    ],
+    related: ["pharma-distributor-software", "medical-store-software", "pharmacy-purchase-bill-scanner", "pharmacy-billing-software"],
+  },
+];
+
+export const SEO_PAGE_MAP = Object.fromEntries(SEO_PAGES.map((p) => [p.slug, p]));
