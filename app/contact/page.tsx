@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ContactPageClient from "./ContactPageClient";
 
 export const metadata: Metadata = {
-  title: "Contact Us — Request a Demo",
+  title: "Contact VignyX Labs: Book a Pharmacy Software Demo",
   description:
-    "Get in touch with VignyX. Request a live demo on WhatsApp or send us a message — we personally respond within 4 hours.",
+    "Book a free demo of VignyX pharmacy billing software and pharma ERP. Get pricing for your medical store, pharmacy chain, hospital, godown, distributor, C&F or pharma company. Help by email and WhatsApp.",
   alternates: {
     canonical: "/contact",
   },

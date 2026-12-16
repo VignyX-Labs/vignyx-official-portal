@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import PageShell from "@/components/site/PageShell";
 import { COMPANY_NAME, COMPANY_LOCATION } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -13,19 +12,10 @@ export const metadata: Metadata = {
 
 export default function TermsOfService() {
   return (
-    <>
-      <Navbar />
-      <main className="pt-28 pb-20">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <div className="mb-10">
-            <span className="text-[#4338ca] text-sm font-semibold uppercase tracking-widest">Legal</span>
-            <h1 className="text-4xl font-bold text-[#0f172a] mt-2 mb-4">Terms of Service</h1>
-            <p className="text-slate-500 text-sm">Last updated: December 2026</p>
-          </div>
-
-          <div className="space-y-8 text-slate-700 leading-relaxed">
+    <PageShell tag="Legal" title="Terms of Service" lead="The terms for using VignyX pharmacy and pharma supply chain software." meta="Last updated: December 2026">
+      <div className="doc">
             <section>
-              <h2 className="text-xl font-bold text-[#0f172a] mb-3">1. Acceptance of Terms</h2>
+              <h2><span className="n">1</span>Acceptance of Terms</h2>
               <p>
                 VignyX (&quot;Service&quot;) is operated by {COMPANY_NAME} (&quot;we&quot;, &quot;us&quot;). By accessing or using the Service, you agree to be bound by these Terms of Service.
                 If you do not agree, please do not use our Service. These terms apply to all users, including
@@ -34,7 +24,7 @@ export default function TermsOfService() {
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-[#0f172a] mb-3">2. Description of Service</h2>
+              <h2><span className="n">2</span>Description of Service</h2>
               <p>
                 VignyX provides an AI-powered pharmacy and pharma cloud platform for Indian healthcare businesses,
                 including features for billing, AI bill reading, purchasing, stock tracking, expiry management, billing, WhatsApp alerts, and analytics.
@@ -42,8 +32,8 @@ export default function TermsOfService() {
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-[#0f172a] mb-3">3. Account Responsibilities</h2>
-              <ul className="list-disc pl-5 space-y-2">
+              <h2><span className="n">3</span>Account Responsibilities</h2>
+              <ul>
                 <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
                 <li>You must provide accurate and complete information when registering.</li>
                 <li>You are responsible for all activities that occur under your account.</li>
@@ -52,7 +42,7 @@ export default function TermsOfService() {
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-[#0f172a] mb-3">4. Subscription and Billing</h2>
+              <h2><span className="n">4</span>Subscription and Billing</h2>
               <p>
                 VignyX operates on a subscription basis. Fees are billed monthly or annually as per the
                 selected plan. The first month is free for new customers. All prices exclude applicable GST. Subscriptions auto-renew
@@ -61,9 +51,9 @@ export default function TermsOfService() {
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-[#0f172a] mb-3">5. Prohibited Uses</h2>
+              <h2><span className="n">5</span>Prohibited Uses</h2>
               <p>You may not use VignyX to:</p>
-              <ul className="list-disc pl-5 space-y-2 mt-2">
+              <ul>
                 <li>Store or process data for purposes other than legitimate healthcare inventory management</li>
                 <li>Violate any applicable Indian laws or regulations</li>
                 <li>Attempt to gain unauthorized access to any part of the Service</li>
@@ -72,7 +62,7 @@ export default function TermsOfService() {
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-[#0f172a] mb-3">6. Limitation of Liability</h2>
+              <h2><span className="n">6</span>Limitation of Liability</h2>
               <p>
                 VignyX is provided &quot;as is.&quot; While we strive for accuracy in our inventory alerts and
                 recommendations, we are not liable for business decisions made based on our platform&apos;s data.
@@ -81,7 +71,7 @@ export default function TermsOfService() {
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-[#0f172a] mb-3">7. Governing Law</h2>
+              <h2><span className="n">7</span>Governing Law</h2>
               <p>
                 These Terms are governed by the laws of India. Any disputes will be subject to the exclusive
                 jurisdiction of courts in Tirupati, Andhra Pradesh.
@@ -89,18 +79,15 @@ export default function TermsOfService() {
             </section>
 
             <section>
-              <h2 className="text-xl font-bold text-[#0f172a] mb-3">8. Contact</h2>
+              <h2><span className="n">8</span>Contact</h2>
               <p>
                 For questions about these Terms:<br />
                 <strong>{COMPANY_NAME}</strong><br />
                 {COMPANY_LOCATION}<br />
-                <a href="mailto:vignyx.labs@gmail.com" className="text-[#4338ca] hover:underline">vignyx.labs@gmail.com</a>
+                <a href="mailto:vignyx.labs@gmail.com">vignyx.labs@gmail.com</a>
               </p>
             </section>
-          </div>
-        </div>
-      </main>
-      <Footer />
-    </>
+      </div>
+    </PageShell>
   );
 }
