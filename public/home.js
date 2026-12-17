@@ -39,10 +39,11 @@ $('sdots').innerHTML=S.map(()=>'<i></i>').join('');
 const sts=[...document.querySelectorAll('.st')],scs=[...document.querySelectorAll('.sc')],dts=[...document.querySelectorAll('#sdots i')];
 let cur=-1;const setStep=i=>{if(i===cur)return;cur=i;[sts,scs,dts].forEach(a=>a.forEach((x,j)=>x.classList.toggle('on',j===i)))};
 setStep(0);
-/* one swipe = one step in the pinned story (the pin is sticky, so jumps are invisible) */
+/* one swipe = one step. Phones: a normal card you swipe sideways (no scroll tricks). Desktop: pinned story, one wheel/trackpad gesture per step. */
+const MOB=matchMedia('(max-width:899px)').matches;
 const stEl=$('st'),N=S.length,sgOf=()=>(stEl.offsetHeight-innerHeight)/N,stTop=()=>stEl.getBoundingClientRect().top+scrollY;
 let g0=null,auto=false,autoT=0,endT=0,lockY=0,rest=scrollY;
-const goStep=i=>{auto=true;g0=null;lockY=rest=Math.round(stTop()+(i+.5)*sgOf());scrollTo({top:lockY,behavior:'instant'});clearTimeout(autoT);autoT=setTimeout(()=>{auto=false},450)};
+const goStep=i=>{if(MOB){setStep(i);return}auto=true;g0=null;lockY=rest=Math.round(stTop()+(i+.5)*sgOf());scrollTo({top:lockY,behavior:'instant'});clearTimeout(autoT);autoT=setTimeout(()=>{auto=false},450)};
 const s0Of=o=>Math.max(0,Math.min(N-1,Math.floor(o/sgOf())));
 const guard=()=>{const t=stTop(),sg=sgOf(),run=sg*N,off=scrollY-t,o0=g0-t;
  if(o0<0){if(off>.5*sg&&off<run)goStep(0);return}
@@ -53,8 +54,17 @@ const settle=()=>{if(auto||g0===null)return;const t=stTop(),sg=sgOf(),run=sg*N,o
  if(off<0||off>run)return;
  let i;if(o0<0)i=0;else if(o0>run)i=N-1;else{const s0=s0Of(o0),dy=off-o0;i=Math.abs(dy)<24?s0:Math.max(0,Math.min(N-1,s0+Math.sign(dy)))}
  if(Math.abs(off-(i+.5)*sg)>3)goStep(i)};
-if(!RM){addEventListener('scroll',()=>{if(auto){if(Math.abs(scrollY-lockY)>2)scrollTo({top:lockY,behavior:'instant'});return}if(g0===null)g0=rest;guard();clearTimeout(endT);endT=setTimeout(settle,180)},{passive:true});}
+if(!RM&&!MOB){addEventListener('scroll',()=>{if(auto){if(Math.abs(scrollY-lockY)>2)scrollTo({top:lockY,behavior:'instant'});return}if(g0===null)g0=rest;guard();clearTimeout(endT);endT=setTimeout(settle,180)},{passive:true});}
 sts.forEach((x,i)=>x.addEventListener('click',()=>goStep(i)));
+if(MOB){const pin=stEl.querySelector('.pin');let x0=null,y0=0,idle=0;
+ const mh=document.querySelector('.mhd .lead');if(mh)mh.textContent='Swipe the phone left or right to follow one day at the counter.';
+ dts.forEach((d,i)=>{d.setAttribute('role','button');d.setAttribute('aria-label','Step '+(i+1));d.addEventListener('click',()=>{idle=Date.now();setStep(i)})});
+ pin.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+ pin.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
+  if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2){idle=Date.now();setStep(Math.max(0,Math.min(N-1,cur+(dx<0?1:-1))))}},{passive:true});
+ pin.addEventListener('click',e=>{if(e.target.closest('#sdots'))return;if(e.target.closest('.sp')){idle=Date.now();setStep((cur+1)%N)}});
+ let vis=false;new IntersectionObserver(es=>{vis=es[0].isIntersecting},{threshold:.4}).observe(pin);
+ if(!RM)setInterval(()=>{if(vis&&Date.now()-idle>8000)setStep((cur+1)%N)},3800);}
 
 /* solutions */
 const T=[
@@ -145,7 +155,7 @@ const onScroll=()=>{tick=false;const y=scrollY,vh=innerHeight,H=document.documen
  stk.classList.toggle('show',y>vh*.6);
  if(RM)return;
  const k=Math.min(1,y/vh);hp.style.transform=`perspective(1000px) rotateX(${k*14}deg) rotateY(${-k*10}deg) translateY(${k*-30}px) scale(${1-k*.08})`;
- const r=st.getBoundingClientRect(),p=Math.min(.999,Math.max(0,-r.top/(r.height-vh)));setStep(Math.floor(p*S.length));
+ if(!MOB){const r=st.getBoundingClientRect(),p=Math.min(.999,Math.max(0,-r.top/(r.height-vh)));setStep(Math.floor(p*S.length))}
  const h=hz.getBoundingClientRect(),q=Math.min(1,Math.max(0,-h.top/(h.height-vh)));const max=tr.scrollWidth-innerWidth;tr.style.transform=`translateX(${-q*Math.max(0,max)}px)`;hzb.style.width=(q*100)+'%';
 };
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
