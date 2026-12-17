@@ -1,7 +1,7 @@
 export const WHATSAPP_NUMBER = "919515585898";
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://vignyx.in";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.vignyx.com";
 
 export const CONTACT_EMAIL = "vignyx.labs@gmail.com";
 
