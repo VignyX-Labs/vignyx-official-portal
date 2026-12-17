@@ -74,7 +74,8 @@ body{padding-bottom:84px}@media(min-width:900px){body{padding-bottom:0}}
 /* kinetic story (pinned) */
 .deep{background:linear-gradient(180deg,#3123c0,#2a1fb0);color:#fff}
 .deep .lead{color:#dfe3ff}.deep .tag{color:#fff;box-shadow:inset 3px 3px 8px #1d148a,inset -3px -3px 8px #4a3ee0}
-.story{position:relative;height:420vh}
+.story{position:relative;height:260vh}
+.st{cursor:pointer}
 .pin{position:sticky;top:0;height:100vh;height:100svh;display:grid;align-content:center;overflow:hidden}
 .pin .wrap{display:grid;gap:20px;width:100%}
 @media(min-width:900px){.pin .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:60px}}
@@ -137,7 +138,7 @@ body{padding-bottom:84px}@media(min-width:900px){body{padding-bottom:0}}
 .ol span{color:var(--mu);font-size:15px}
 
 /* sideways flow (pinned horizontal) */
-.hz{position:relative;height:300vh}
+.hz{position:relative;height:240vh}
 .hz .pin{align-content:center}
 .track{display:flex;gap:18px;padding-inline:max(18px,calc((100vw - 1200px)/2 + 18px));will-change:transform}
 .fc{flex:none;width:min(300px,78vw);border-radius:26px;padding:24px;position:relative}

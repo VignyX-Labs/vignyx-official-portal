@@ -39,6 +39,22 @@ $('sdots').innerHTML=S.map(()=>'<i></i>').join('');
 const sts=[...document.querySelectorAll('.st')],scs=[...document.querySelectorAll('.sc')],dts=[...document.querySelectorAll('#sdots i')];
 let cur=-1;const setStep=i=>{if(i===cur)return;cur=i;[sts,scs,dts].forEach(a=>a.forEach((x,j)=>x.classList.toggle('on',j===i)))};
 setStep(0);
+/* one swipe = one step in the pinned story (the pin is sticky, so jumps are invisible) */
+const stEl=$('st'),N=S.length,sgOf=()=>(stEl.offsetHeight-innerHeight)/N,stTop=()=>stEl.getBoundingClientRect().top+scrollY;
+let g0=null,auto=false,autoT=0,endT=0,lockY=0,rest=scrollY;
+const goStep=i=>{auto=true;g0=null;lockY=rest=Math.round(stTop()+(i+.5)*sgOf());scrollTo({top:lockY,behavior:'instant'});clearTimeout(autoT);autoT=setTimeout(()=>{auto=false},450)};
+const s0Of=o=>Math.max(0,Math.min(N-1,Math.floor(o/sgOf())));
+const guard=()=>{const t=stTop(),sg=sgOf(),run=sg*N,off=scrollY-t,o0=g0-t;
+ if(o0<0){if(off>.5*sg&&off<run)goStep(0);return}
+ if(o0>run){if(off<run-.5*sg&&off>0)goStep(N-1);return}
+ const s0=s0Of(o0);
+ if(s0<N-1&&off>(s0+1.5)*sg)goStep(s0+1);else if(s0>0&&off<(s0-.5)*sg)goStep(s0-1)};
+const settle=()=>{if(auto||g0===null)return;const t=stTop(),sg=sgOf(),run=sg*N,off=scrollY-t,o0=g0-t;g0=null;rest=scrollY;
+ if(off<0||off>run)return;
+ let i;if(o0<0)i=0;else if(o0>run)i=N-1;else{const s0=s0Of(o0),dy=off-o0;i=Math.abs(dy)<24?s0:Math.max(0,Math.min(N-1,s0+Math.sign(dy)))}
+ if(Math.abs(off-(i+.5)*sg)>3)goStep(i)};
+if(!RM){addEventListener('scroll',()=>{if(auto){if(Math.abs(scrollY-lockY)>2)scrollTo({top:lockY,behavior:'instant'});return}if(g0===null)g0=rest;guard();clearTimeout(endT);endT=setTimeout(settle,180)},{passive:true});}
+sts.forEach((x,i)=>x.addEventListener('click',()=>goStep(i)));
 
 /* solutions */
 const T=[
