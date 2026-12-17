@@ -60,9 +60,10 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
-  verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION
-    ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION }
-    : undefined,
+  // Google Search Console ownership for https://www.vignyx.com/ — keep this, or the site is unverified.
+  verification: {
+    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION ?? "_b3zhDdEaW-6kkpB2hN7s_QekdLzisV-6V1imdtd9ho",
+  },
 };
 
 export default function RootLayout({
