@@ -19,6 +19,7 @@ const drawerLinks = [
   { label: "Why VignyX Labs", href: "/#different" },
   { label: "C&F & pharma", href: "/#cnf" },
   { label: "Plans", href: "/#pricing" },
+  { label: "Guides", href: "/guides" },
   { label: "Contact & help", href: "/contact" },
 ];
 

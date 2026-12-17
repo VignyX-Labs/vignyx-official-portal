@@ -30,6 +30,7 @@ export default function SiteFooter() {
             <h4>Company</h4>
             <ul>
               <li><a href="/contact">Book a demo</a></li>
+              <li><a href="/guides">Guides</a></li>
               <li><a href="/#faq">FAQ</a></li>
               <li><a href="/privacy-policy">Privacy Policy</a></li>
               <li><a href="/terms-of-service">Terms of Service</a></li>

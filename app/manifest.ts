@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "VignyX — Intelligent Healthcare Operations",
+    name: "VignyX Labs: Pharmacy & Pharma Software",
     short_name: "VignyX",
     description:
-      "AI-powered inventory management for Indian medical shops and hospital pharmacies.",
+      "Pharmacy billing software and pharma ERP for India: billing, stock, AI bill reading, purchasing, payments and GST.",
     start_url: "/",
     display: "standalone",
     background_color: "#f8fafc",

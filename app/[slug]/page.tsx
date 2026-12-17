@@ -4,6 +4,7 @@ import SiteHeader from "@/components/site/SiteHeader";
 import SiteFooter from "@/components/site/SiteFooter";
 import Reveal from "@/components/site/Reveal";
 import { SEO_PAGES, SEO_PAGE_MAP } from "@/lib/data/seoPages";
+import { guidesFor } from "@/lib/data/guides";
 import { SITE_URL, CONTACT_EMAIL, whatsAppLink } from "@/lib/constants";
 
 export const dynamicParams = false;
@@ -25,6 +26,15 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       description: page.description,
       url: `${SITE_URL}/${page.slug}`,
       type: "website",
+      siteName: "VignyX Labs",
+      locale: "en_IN",
+      images: [{ url: "/og-image.png", width: 1200, height: 630, alt: page.h1 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${page.title} | VignyX Labs`,
+      description: page.description,
+      images: ["/og-image.png"],
     },
   };
 }
@@ -63,6 +73,7 @@ export default function SeoLandingPage({ params }: { params: { slug: string } })
   ];
 
   const related = page.related.map((s) => SEO_PAGE_MAP[s]).filter(Boolean);
+  const guides = guidesFor(page.slug);
 
   return (
     <>
@@ -191,6 +202,19 @@ export default function SeoLandingPage({ params }: { params: { slug: string } })
                 ))}
               </div>
             </div>
+            {guides.length > 0 && (
+              <div className="lp-related rv">
+                <h2>Guides</h2>
+                <div>
+                  {guides.map((g) => (
+                    <a key={g.slug} href={`/guides/${g.slug}`}>
+                      <b>{g.h1}</b>
+                      <span>{g.readMins} min read</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </section>
       </main>
